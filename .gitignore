@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.streamlit/
+Thumbs.db
+.DS_Store
+it_spend.xlsx
+human_resources.xlsx
